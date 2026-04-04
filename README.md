@@ -87,7 +87,7 @@ dashboard-ventes/
 - **Filtres enchaînés** — région, année et mois combinés avec opérateurs booléens pandas
 - **Architecture multi-pages** — app.py + dossier pages/ — navigation native Streamlit
 
-[![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-red)](https://dashboard-ventes-assuravia.streamlit.app/))
+[![Streamlit](https://img.shields.io/badge/Streamlit-dashboard%20app%20Test-red)](https://dashboard-ventes-assuravia.streamlit.app/)
 ---
 
 ## Limites connues
